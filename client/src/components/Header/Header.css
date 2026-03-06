@@ -1,0 +1,146 @@
+/* =========================
+   HEADER WRAPPER
+========================= */
+
+.navbar-custom {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 96px;
+    z-index: 1000;
+    background: transparent;
+}
+
+.nav-inner {
+    max-width: 1280px;
+    margin: 0 auto;
+    height: 100%;
+    padding: 0 32px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+/* =========================
+   LOGO
+========================= */
+
+.logo-wrap {
+    display: flex;
+    align-items: center;
+}
+
+.nav-logo {
+    height: 62px;
+    width: auto;
+    display: block;
+}
+
+/* =========================
+   NAV LINKS
+========================= */
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 36px;
+}
+
+/* normal nav items */
+.nav-item {
+    position: relative;
+    font-size: 16px;
+    font-weight: 500;
+    color: #0f3d2e;
+    text-decoration: none;
+    line-height: 1;
+    padding-bottom: 4px;
+}
+
+/* underline only for nav items */
+.nav-item::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: -8px;
+    width: 0%;
+    height: 2px;
+    background-color: #0f3d2e;
+    transform: translateX(-50%);
+    transition: width 0.25s ease;
+}
+
+.nav-item:hover::after,
+.nav-item.active::after {
+    width: 55%;
+}
+
+/* =========================
+   CTA BUTTON (ISOLATED)
+========================= */
+
+.nav-cta {
+    all: unset;
+    cursor: pointer;
+
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    height: 44px;
+    padding: 0 28px;
+
+    border: 1.5px solid #000;
+    border-radius: 12px;
+
+    font-size: 15px;
+    font-weight: 500;
+    color: #000;
+    text-decoration: none;
+
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* CTA underline — isolated */
+.nav-cta::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 8px;
+    width: 0%;
+    height: 2px;
+    background-color: #ffffff;
+    transform: translateX(-50%);
+    transition: width 0.25s ease;
+}
+
+.nav-cta:hover {
+    background-color: #0f3d2e;
+    color: #ffffff;
+}
+
+.nav-cta:hover::after {
+    width: 60%;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 992px) {
+    .navbar-custom {
+        height: auto;
+        padding: 14px 0;
+    }
+
+    .nav-links {
+        gap: 24px;
+    }
+
+    .nav-logo {
+        height: 52px;
+    }
+}

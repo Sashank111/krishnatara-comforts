@@ -1,0 +1,112 @@
+.gallery-preview {
+    padding: 120px 20px;
+    background: #fdf7ee;
+    text-align: center;
+}
+
+/* title */
+.gallery-title {
+    font-size: 42px;
+    font-weight: 500;
+    color: #0f3d2e;
+    margin-bottom: 12px;
+}
+
+/* subtitle */
+.gallery-subtitle {
+    font-size: 15px;
+    color: #2f2f2f;
+    margin-bottom: 18px;
+}
+
+/* divider line */
+.gallery-divider {
+    width: 120px;
+    height: 2px;
+    background-color: #0f3d2e;
+    margin: 0 auto 60px;
+}
+
+/* grid */
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+    max-width: 1200px;
+    margin: 0 auto 60px;
+}
+
+/* image cards */
+.gallery-card {
+    border-radius: 22px;
+    overflow: hidden;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 300px;
+    object-fit: cover;
+    display: block;
+}
+
+/* =========================
+   GALLERY CTA BUTTON
+========================= */
+
+.gallery-btn {
+    all: unset;
+    display: inline-block;
+    background-color: transparent;
+    border: 1.5px solid #0f3d2e;
+    color: #0f3d2e;
+    padding: 14px 34px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 500;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.25s ease, color 0.25s ease;
+}
+
+/* underline hidden by default */
+.gallery-btn::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 10px;
+    width: 0%;
+    height: 2px;
+    background-color: #ffffff;
+    transform: translateX(-50%);
+    transition: width 0.25s ease;
+}
+
+/* hover state (matches Figma) */
+.gallery-btn:hover {
+    background-color: #0f3d2e;
+    color: #ffffff;
+}
+
+/* underline appears on hover */
+.gallery-btn:hover::after {
+    width: 55%;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media (max-width: 900px) {
+    .gallery-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .gallery-card img {
+        height: 240px;
+    }
+
+    .gallery-title {
+        font-size: 32px;
+    }
+}

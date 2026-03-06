@@ -1,0 +1,109 @@
+.attractions-page {
+    background: #f9f7f2;
+    padding-bottom: 80px;
+}
+
+.attractions-banner {
+    width: 100%;
+    min-height: 90vh;
+
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center top; /* KEY: anchor top, crop bottom */
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding-top: 120px; /* space for header */
+    box-sizing: border-box;
+}
+
+/* REMOVED .attractions-banner::before */
+
+/* Text card */
+.banner-overlay {
+    max-width: 680px;
+    padding: 32px 40px;
+
+    background: rgba(255, 255, 255, 0.92);
+    border-radius: 16px;
+    text-align: center;
+
+    box-shadow: 0 14px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Heading */
+.banner-overlay h1 {
+    font-size: 44px;
+    font-weight: 600;
+    color: #0f3d2e;
+    margin-bottom: 10px;
+}
+
+/* Description */
+.banner-overlay p {
+    font-size: 16px;
+    line-height: 1.6;
+    color: #3b3b3b;
+    max-width: 520px;
+}
+
+/* Grid */
+.attractions-grid {
+    max-width: 1200px;
+    margin: 70px auto 0;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 32px;
+}
+
+/* Card */
+.attraction-card {
+    background: #ffffff;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.08);
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.attraction-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 0.12);
+}
+
+.attraction-card img {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.card-body h3 {
+    font-size: 1.25rem;
+    color: #0f3d2e;
+    margin-bottom: 6px;
+}
+
+.card-body span {
+    font-size: 0.85rem;
+    color: #6c8b7f;
+    display: block;
+    margin-bottom: 10px;
+}
+
+.card-body p {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    color: #444;
+}
+
+/* CTA */
+.attractions-cta {
+    text-align: center;
+    margin-top: 70px;
+}

@@ -1,0 +1,78 @@
+.hero {
+    min-height: 100vh;
+    width: 100%;
+    background-size: cover;
+    background-position: center bottom;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+}
+
+/* soft overlay like Figma */
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.hero-content {
+    position: relative;
+    text-align: center;
+    max-width: 900px;
+    padding: 0 20px;
+}
+
+.hero-content h1 {
+    font-size: 48px;
+    font-weight: 500;
+    color: #0f3d2e;
+    margin-bottom: 12px;
+}
+
+.hero-content p {
+    font-size: 16px;
+    color: #2f2f2f;
+    margin-bottom: 32px;
+}
+
+/* =========================
+   HERO CTA BUTTON (FINAL)
+========================= */
+
+.hero-btn {
+    all: unset;
+    background-color: #0f3d2e;
+    color: #ffffff;
+    border-radius: 12px;
+    padding: 14px 32px;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 0.3px;
+    cursor: pointer;
+    display: inline-block;
+    position: relative;
+    transition: background-color 0.25s ease;
+}
+
+/* underline inside button */
+.hero-btn::after {
+    content: '';
+    position: absolute;
+    left: 50%;
+    bottom: 10px;
+    width: 0%;
+    height: 2px;
+    background-color: #ffffff;
+    transform: translateX(-50%);
+    transition: width 0.25s ease;
+}
+
+.hero-btn:hover {
+    background-color: #0b2f23;
+}
+
+.hero-btn:hover::after {
+    width: 55%;
+}

@@ -1,0 +1,26 @@
+.reviews-preview {
+    background-color: #fef7ed;
+    padding: 72px 0 80px;
+    text-align: center;
+}
+
+/* reuse existing section styles */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #0f3d2e;
+    margin-bottom: 10px;
+}
+
+.section-divider {
+    width: 110px;
+    height: 2px;
+    background-color: #0f3d2e;
+    margin: 0 auto 36px;
+}
+
+/* Elfsight container spacing */
+.elfsight-app-8e7ac119-9ff8-4cd8-abbe-ebc1240b5601 {
+    max-width: 1200px;
+    margin: 0 auto;
+}

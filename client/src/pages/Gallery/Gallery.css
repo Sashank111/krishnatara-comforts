@@ -1,0 +1,83 @@
+.gallery-page {
+    background: #faf7f2;
+    padding-bottom: 60px;
+}
+
+/* Banner */
+.gallery-banner {
+    height: 65vh;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    padding: 0 20px;
+}
+
+.gallery-banner h1 {
+    font-size: 36px;
+    color: #0f3d2e;
+    margin-bottom: 12px;
+}
+
+.gallery-banner p {
+    max-width: 700px;
+    margin: 0 auto;
+    font-size: 16px;
+    color: #2f2f2f;
+}
+
+/* Grid */
+.gallery-grid {
+    max-width: 1200px;
+    margin: 60px auto;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px;
+    padding: 0 20px;
+}
+
+.gallery-card {
+    position: relative;
+    border-radius: 14px;
+    overflow: hidden;
+}
+
+.gallery-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+    display: block;
+}
+
+.gallery-card span {
+    position: absolute;
+    bottom: 10px;
+    left: 10px;
+    background: rgba(0, 0, 0, 0.55);
+    color: #fff;
+    font-size: 13px;
+    padding: 6px 10px;
+    border-radius: 6px;
+}
+
+/* CTA Button */
+.gallery-btn {
+    display: block;
+    width: fit-content;
+    margin: 40px auto 0;
+    padding: 14px 36px;
+    border-radius: 12px;
+    border: 1.5px solid #0f3d2e;
+    background: transparent;
+    color: #0f3d2e;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.25s;
+}
+
+.gallery-btn:hover {
+    background: #0f3d2e;
+    color: #fff;
+}

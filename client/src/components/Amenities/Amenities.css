@@ -1,0 +1,67 @@
+.amenities-preview {
+    background-color: #fef7ed;
+    padding: 64px 0 72px;
+    text-align: center;
+}
+
+/* title */
+.section-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 40px;
+    color: #0f3d2e;
+    margin-bottom: 10px;
+}
+
+/* divider */
+.section-divider {
+    width: 110px;
+    height: 2px;
+    background-color: #0f3d2e;
+    margin: 0 auto 44px;
+}
+
+/* rows */
+.amenities-row {
+    display: flex;
+    justify-content: center;
+    gap: 48px;
+    margin-bottom: 28px;
+}
+
+/* second row slightly tighter */
+.row-two {
+    gap: 56px;
+}
+
+/* item */
+.amenity {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 14px;
+    font-weight: 500;
+    letter-spacing: 0.4px;
+    color: #2e2e2e;
+}
+
+/* icon */
+.amenity i {
+    font-size: 20px;
+    color: #2e2e2e;
+}
+
+/* responsive */
+@media (max-width: 900px) {
+    .amenities-row {
+        flex-wrap: wrap;
+        gap: 24px 32px;
+    }
+}
+
+@media (max-width: 480px) {
+    .amenities-row {
+        flex-direction: column;
+        align-items: center;
+        gap: 20px;
+    }
+}
